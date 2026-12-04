@@ -1,0 +1,831 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+/* ОСНОВНЫЕ НАСТРОЙКИ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Manrope', sans-serif;
+    color: #fff;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 110%,
+            rgba(132, 65, 145, 0.22),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 85% 15%,
+            rgba(65, 58, 130, 0.2),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 10% 35%,
+            rgba(90, 45, 115, 0.18),
+            transparent 50%
+        ),
+        linear-gradient(
+            145deg,
+            #080b1c 0%,
+            #121027 42%,
+            #21132f 75%,
+            #100d23 100%
+        );
+
+    background-attachment: fixed;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* ОСНОВНОЙ КОНТЕЙНЕР */
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 25px;
+    position: relative;
+}
+
+/* ДЕКОРАТИВНЫЕ СВЕЧЕНИЯ */
+
+.container::before,
+.container::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(100px);
+    pointer-events: none;
+}
+
+.container::before {
+    background: rgba(176, 76, 255, 0.18);
+    top: -150px;
+    left: -100px;
+    animation: ambientGlow 18s ease-in-out infinite alternate;
+}
+
+.container::after {
+    background: rgba(255, 90, 180, 0.13);
+    bottom: -150px;
+    right: -100px;
+    animation: ambientGlowReverse 23s ease-in-out infinite alternate;
+}
+/* ДВИЖУЩАЯСЯ КОСМИЧЕСКАЯ ТУМАННОСТЬ */
+
+.container {
+    isolation: isolate;
+}
+
+.container::before,
+.container::after {
+    z-index: -1;
+}
+
+.container {
+    background:
+        radial-gradient(
+            ellipse at 30% 45%,
+            rgba(116, 72, 170, 0.13),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 75% 65%,
+            rgba(190, 85, 155, 0.10),
+            transparent 40%
+        );
+    background-size: 180% 180%;
+    animation: nebulaDrift 24s ease-in-out infinite alternate;
+}
+
+@keyframes nebulaDrift {
+    0% {
+        background-position: 0% 20%;
+    }
+
+    50% {
+        background-position: 100% 80%;
+    }
+
+    100% {
+        background-position: 20% 100%;
+    }
+}
+/* ЦЕНТРАЛЬНАЯ КАРТОЧКА */
+
+.welcome {
+    width: 100%;
+    max-width: 720px;
+    padding: 55px 55px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(29, 25, 52, 0.88),
+            rgba(19, 17, 38, 0.94)
+        );
+
+    border: 1px solid rgba(202, 164, 225, 0.22);
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.38),
+        0 0 45px rgba(143, 91, 174, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.07);
+
+    backdrop-filter: blur(18px);
+    animation: appear 1.2s ease;
+}
+
+/* МАЛЕНЬКАЯ ЗВЕЗДА */
+
+.decorative-star {
+    color: #ffb9e8;
+    font-size: 30px;
+    margin-bottom: 25px;
+    animation: starGlow 3s ease-in-out infinite;
+}
+
+/* ПОДЗАГОЛОВОК */
+
+.subtitle {
+    color: #d7a4ec;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 28px;
+}
+
+/* ГЛАВНЫЙ ЗАГОЛОВОК */
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.15;
+    font-weight: 300;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #f5a9df;
+    text-shadow: 0 0 25px rgba(255, 130, 210, 0.3);
+}
+/* АКЦЕНТНЫЕ ЗАГОЛОВКИ ГЛАВ */
+
+.chapter h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 6vw, 58px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: #f8e5ff;
+    text-shadow: 0 0 25px rgba(220, 150, 255, 0.18);
+}
+/* ОПИСАНИЕ */
+
+.description {
+    max-width: 470px;
+    margin: 0 auto 38px;
+    color: #d8c6e4;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 2;
+    letter-spacing: 0.15px;
+    text-align: center;
+}
+
+/* КНОПКА */
+
+.start-button {
+    padding: 16px 38px;
+    border: 1px solid rgba(255, 190, 240, 0.4);
+    border-radius: 50px;
+
+    background: linear-gradient(135deg, #bd65cf, #e879b9);
+    color: white;
+
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 0 25px rgba(221, 100, 210, 0.2);
+}
+
+.start-button span {
+    margin-left: 7px;
+}
+
+.start-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 35px rgba(230, 110, 220, 0.45);
+    filter: brightness(1.12);
+}
+
+.start-button:active {
+    transform: scale(0.97);
+}
+
+/* НИЖНЯЯ НАДПИСЬ */
+
+.footer-text {
+    margin-top: 40px;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: rgba(210, 180, 230, 0.45);
+}
+
+/* АНИМАЦИИ */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes starGlow {
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
+@media (max-width: 600px) {
+    .welcome {
+        padding: 50px 22px;
+    }
+
+    .subtitle {
+    color: #d9a9e8;
+    font-family: 'Manrope', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3.5px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-shadow: 0 0 14px rgba(210, 135, 235, 0.18);
+}
+
+    .description {
+        font-size: 14px;
+    }
+
+    .start-button {
+        padding: 15px 28px;
+    }
+}
+/* ЗВЁЗДНОЕ НЕБО */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.6;
+    box-shadow: 0 0 6px #fff, 0 0 12px #dcaaff;
+    animation: twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.25;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 0.9;
+        transform: scale(1.4);
+    }
+}
+
+/* ПАДАЮЩАЯ ЗВЕЗДА */
+
+.shooting-star {
+    position: absolute;
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        rgba(255,255,255,0),
+        #f6caff,
+        #fff
+    );
+    border-radius: 50%;
+    filter: drop-shadow(0 0 5px #e9aaff);
+    transform: rotate(-35deg);
+    animation: shooting 1.2s ease-out forwards;
+}
+
+@keyframes shooting {
+    0% {
+        opacity: 0;
+        transform: translate(0, 0) rotate(-35deg);
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-300px, 210px) rotate(-35deg);
+    }
+}
+
+/* СЛУЖЕБНЫЕ КЛАССЫ */
+
+.hidden {
+    display: none !important;
+}
+
+.chapter {
+    animation: appear 0.8s ease both;
+}
+
+.chapter-number {
+    display: inline-block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    color: #f0b9ed;
+    margin: 0 0 22px;
+    padding: 5px 18px;
+
+    border-top: 1px solid rgba(230, 170, 245, 0.35);
+    border-bottom: 1px solid rgba(230, 170, 245, 0.35);
+
+    text-shadow: 0 0 15px rgba(230, 150, 255, 0.5);
+        background: rgba(190, 110, 220, 0.045);
+    border-radius: 4px;
+    text-shadow: 0 0 18px rgba(245, 170, 255, 0.75);
+}
+
+/* ПОЛЕ ОТВЕТА */
+
+.answer-input {
+    display: block;
+    width: 100%;
+    max-width: 410px;
+    margin: 0 auto 20px;
+    padding: 17px 22px;
+
+    color: #fff;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0.3px;
+
+    background: rgba(18, 10, 32, 0.55);
+    border: 1px solid rgba(210, 155, 235, 0.25);
+    border-radius: 12px;
+    outline: none;
+
+    box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+
+
+.answer-input::placeholder {
+    color: rgba(220, 195, 230, 0.45);
+}
+
+.answer-input:focus {
+    border-color: #e9a5ec;
+    box-shadow: 0 0 18px rgba(220, 130, 230, 0.2);
+}
+
+.feedback {
+    min-height: 32px;
+    margin-top: 22px;
+    padding: 8px 14px;
+
+    color: #f0b8e8;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 0.2px;
+
+    text-shadow: 0 0 12px rgba(235, 150, 225, 0.18);
+    transition: opacity 0.3s ease;
+}
+.success-reveal {
+    margin-top: 25px;
+    animation: appear 0.8s ease both;
+}
+
+.deacon-image {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto 26px;
+
+    padding: 6px;
+    background: rgba(235, 210, 245, 0.07);
+
+    border: 1px solid rgba(225, 185, 240, 0.35);
+    border-radius: 5px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.4),
+        0 0 25px rgba(190, 130, 220, 0.12);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.deacon-image:hover {
+    transform: translateY(-4px) rotate(-0.4deg);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.48),
+        0 0 32px rgba(220, 150, 240, 0.2);
+}
+
+
+.dossier {
+    margin: 30px auto 0;
+    max-width: 540px;
+    padding: 36px;
+    text-align: left;
+    position: relative;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(49, 39, 72, 0.88),
+            rgba(29, 25, 50, 0.94)
+        );
+
+    border: 1px solid rgba(211, 176, 230, 0.28);
+    border-radius: 14px;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.24),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06),
+        inset 0 0 30px rgba(180, 130, 210, 0.035);
+}
+
+.dossier-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #dba9f2;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.dossier h2 {
+    color: #f0d8f4;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+    text-align: center;
+    margin-bottom: 24px;
+    text-shadow: 0 0 18px rgba(220, 165, 240, 0.2);
+}
+.dossier-label {
+    color: #d9b5ed;
+    font-family: 'Manrope', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+    opacity: 0.9;
+    text-shadow: 0 0 14px rgba(215, 165, 240, 0.3);
+}
+/* АНИМИРОВАННЫЙ РАЗДЕЛИТЕЛЬ ДОСЬЕ */
+
+/* ПРОБЕГАЮЩИЙ СВЕТОВОЙ БЛИК ДОСЬЕ */
+
+.dossier {
+    overflow: hidden;
+}
+
+.dossier::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -45%;
+    width: 45%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #f4c4ff,
+        #ffffff,
+        #e6a5ff,
+        transparent
+    );
+
+    box-shadow: 0 0 12px rgba(225, 160, 255, 0.9);
+
+    pointer-events: none;
+    animation: dossierSweep 5s ease-in-out infinite;
+}
+
+@keyframes dossierSweep {
+    0% {
+        transform: translateX(0);
+        opacity: 0;
+    }
+
+    12% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateX(320%);
+        opacity: 0;
+    }
+}
+
+@keyframes dossierGlow {
+    0%, 100% {
+        opacity: 0.35;
+        transform: scaleX(0.7);
+        filter: brightness(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scaleX(1.2);
+        filter: brightness(1.5);
+    }
+}
+.dossier-subtitle {
+    color: #c5a9d2;
+    font-size: 13px;
+    text-align: center;
+    font-style: italic;
+}
+
+.dossier-divider {
+    width: 55px;
+    height: 1px;
+    margin: 22px auto;
+    background: #bd83d4;
+    box-shadow: 0 0 8px #bd83d4;
+}
+
+.dossier p:not(.dossier-subtitle):not(.dossier-ending):not(.dossier-label) {
+    color: #eadff0;
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 2;
+    letter-spacing: 0.15px;
+    margin-bottom: 20px;
+}
+
+.dossier-ending {
+    color: #f1c5f3;
+    font-size: 20px;
+    text-align: center;
+    margin: 25px 0 20px;
+}
+
+.dossier-footer {
+    color: #a98ab9;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+.dossier .start-button {
+    display: block;
+    margin: 25px auto 0;
+}
+/* ФОТОГРАФИИ С РЫБАЛКИ */
+
+#successReveal4 .deacon-image {
+    max-width: 320px;
+    max-height: 380px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+/* ЖИВОЕ ФОНОВОЕ СВЕЧЕНИЕ */
+
+@keyframes ambientGlow {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(70px, 45px) scale(1.2);
+    }
+
+    100% {
+        transform: translate(25px, -35px) scale(0.9);
+    }
+}
+
+@keyframes ambientGlowReverse {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(-60px, -40px) scale(1.15);
+    }
+
+    100% {
+        transform: translate(-25px, 35px) scale(0.9);
+    }
+}
+/* ОСОБОЕ ОФОРМЛЕНИЕ ФИНАЛЬНОГО ПИСЬМА */
+
+#finalReveal .dossier {
+    max-width: 580px;
+    padding: 45px 48px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(61, 43, 76, 0.94),
+            rgba(32, 27, 55, 0.97)
+        );
+
+    border: 1px solid rgba(231, 183, 238, 0.38);
+
+    box-shadow:
+        0 25px 65px rgba(0, 0, 0, 0.35),
+        0 0 45px rgba(207, 125, 220, 0.13),
+        inset 0 0 35px rgba(255, 210, 255, 0.035);
+}
+
+#finalReveal .dossier p {
+    color: #f0e2f1;
+    font-size: 15px;
+    line-height: 2.15;
+    letter-spacing: 0.2px;
+    margin-bottom: 27px;
+}
+
+#finalReveal .dossier h2 {
+    margin-top: 35px;
+    margin-bottom: 25px;
+    color: #f4c8f1;
+    font-size: 38px;
+    text-shadow: 0 0 22px rgba(235, 155, 240, 0.3);
+}
+/* ГЛАВНЫЙ ЗАГОЛОВОК ФИНАЛА */
+
+#finalReveal h1 {
+    font-size: clamp(43px, 6vw, 62px);
+    line-height: 1.18;
+    color: #fff0ff;
+    text-shadow:
+        0 0 15px rgba(235, 180, 255, 0.2),
+        0 0 35px rgba(200, 125, 235, 0.18);
+}
+
+#finalReveal h1 span {
+    display: block;
+    margin-top: 8px;
+    color: #f4b9e8;
+    text-shadow:
+        0 0 15px rgba(255, 150, 220, 0.35),
+        0 0 35px rgba(225, 125, 220, 0.2);
+}
+/* ОСОБЕННАЯ КНОПКА ФИНАЛА */
+
+#finalReveal .start-button {
+    position: relative;
+    overflow: hidden;
+
+    max-width: 290px;
+    padding: 18px 35px;
+
+    color: #fff;
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+
+    background: linear-gradient(
+        120deg,
+        #a65bc7,
+        #e47ab9,
+        #bd69d9
+    );
+    background-size: 200% 200%;
+
+    border: 1px solid rgba(255, 220, 255, 0.55);
+    border-radius: 50px;
+
+    box-shadow:
+        0 8px 25px rgba(190, 90, 200, 0.28),
+        0 0 30px rgba(225, 130, 220, 0.2);
+
+    animation: giftButtonGlow 4s ease-in-out infinite;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#finalReveal .start-button:hover {
+    transform: translateY(-4px) scale(1.04);
+
+    box-shadow:
+        0 12px 35px rgba(210, 100, 220, 0.42),
+        0 0 45px rgba(240, 150, 235, 0.35);
+}
+
+#finalReveal .start-button:active {
+    transform: scale(0.97);
+}
+
+@keyframes giftButtonGlow {
+    0%, 100% {
+        background-position: 0% 50%;
+        box-shadow: 0 8px 25px rgba(190, 90, 200, 0.25);
+    }
+
+    50% {
+        background-position: 100% 50%;
+        box-shadow: 0 8px 35px rgba(225, 120, 225, 0.42);
+    }
+}
+/* ТОРЖЕСТВЕННОЕ ПОЯВЛЕНИЕ ФИНАЛА */
+
+#finalReveal {
+    animation: finalLetterAppear 1.6s ease both;
+}
+
+#finalReveal .dossier {
+    animation: finalDossierAppear 1.5s ease both;
+    animation-delay: 0.35s;
+}
+
+@keyframes finalLetterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.97);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+@keyframes finalDossierAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

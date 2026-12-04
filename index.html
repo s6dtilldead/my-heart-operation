@@ -1,0 +1,694 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Операция: Моё сердце</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="stars" id="stars"></div>
+
+        <!-- НАЧАЛЬНЫЙ ЭКРАН -->
+        <section class="welcome" id="welcome">
+
+            <div class="decorative-star">✦</div>
+
+            <p class="subtitle">
+                СЕКРЕТНОЕ ЗАДАНИЕ • 8 ГЛАВ • ОДНА ИСТОРИЯ
+            </p>
+
+            <h1>
+                Операция:<br>
+                <span>Моё сердце</span>
+            </h1>
+
+            <p class="description">
+                У каждой истории есть своё начало.
+                Тебе предстоит вспомнить, с чего началась наша.
+            </p>
+
+            <button class="start-button" id="startButton">
+                Начать операцию <span>♥</span>
+            </button>
+
+            <p class="footer-text">
+                ДОСТУП РАЗРЕШЁН ТОЛЬКО ОДНОМУ ЧЕЛОВЕКУ
+            </p>
+
+        </section>
+
+
+        <!-- ПЕРВАЯ ГЛАВА -->
+        <section class="welcome chapter hidden" id="chapter">
+
+            <p class="subtitle">
+                ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 01 / 08
+            </p>
+
+            <div class="chapter-number">01</div>
+
+            <h1>
+                С чего всё<br>
+                <span>началось?</span>
+            </h1>
+
+            <p class="description">
+                Ты не искала новых знакомств. Просто однажды
+                заметила, что один человек проводит время
+                в мире, который тебе хорошо знаком.
+                Какая игра стала началом нашей истории?
+            </p>
+
+            <input
+                type="text"
+                id="answerInput"
+                class="answer-input"
+                placeholder="Введи свой ответ..."
+                autocomplete="off"
+            >
+
+            <button class="start-button" id="answerButton">
+                Ответить ♥
+            </button>
+
+            <p class="feedback" id="feedback"></p>
+
+        </section>
+
+
+        <!-- ДОСЬЕ ПОСЛЕ ПРАВИЛЬНОГО ОТВЕТА -->
+        <section class="welcome chapter hidden" id="successScreen">
+
+            <div class="success-reveal hidden" id="successReveal">
+
+                <img
+                    src="assets/photos/deacon.jpg"
+                    alt="Дикон из Days Gone"
+                    class="deacon-image"
+                >
+
+                <div class="dossier">
+
+                    <div class="dossier-header">
+                        <span>ДОСЬЕ № 01</span>
+                        <span>ТОЧКА ОТСЧЁТА</span>
+                    </div>
+
+                    <h2>Случайность?</h2>
+
+                    <p class="dossier-subtitle">
+                        У каждой большой истории есть маленькое начало...
+                    </p>
+
+                    <div class="dossier-divider"></div>
+
+                    <p>
+                        Сначала я нашёл тебя во ВКонтакте.
+                        Потом отыскал твой Twitch и решил написать.
+                        А ты заметила, что я стримил Days Gone —
+                        игру, которая тебе так нравилась.
+                    </p>
+
+                    <p>
+                        Казалось бы, обычное совпадение.
+                        Но именно с него началось наше общение.
+                    </p>
+
+                    <p class="dossier-ending">
+                        И вот мы здесь. ♥
+                    </p>
+
+                    <div class="dossier-footer">
+                        КОНЕЦ ДОСЬЕ • НАЧАЛО ИСТОРИИ
+                    </div>
+<button class="start-button" id="nextChapterButton">
+    Продолжить ♥
+</button>
+                </div>
+
+            </div>
+
+        </section>
+<!-- ВТОРАЯ ГЛАВА -->
+<section class="welcome chapter hidden" id="chapter2">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 02 / 08
+    </p>
+
+    <div class="chapter-number">02</div>
+
+    <h1>
+        Два дня<br>
+        <span>в пути</span>
+    </h1>
+
+    <p class="description">
+        Между нами тогда было немало километров.
+        Ты решила преодолеть их не за пару часов,
+        а провести в дороге целых двое суток.
+        Всё ради встречи, которая стала нашей первой.
+
+        В каком городе мы наконец увидели друг друга?
+    </p>
+
+    <input
+        type="text"
+        id="answerInput2"
+        class="answer-input"
+        placeholder="Введи свой ответ..."
+        autocomplete="off"
+    >
+
+    <button class="start-button" id="answerButton2">
+        Ответить ♥
+    </button>
+
+    <p class="feedback" id="feedback2"></p>
+
+</section>
+<!-- ДОСЬЕ № 02 -->
+<section class="success-reveal hidden" id="successReveal2">
+
+    <img
+        src="assets/photos/first-meeting.jpg"
+        alt="Наша первая встреча"
+        class="deacon-image"
+    >
+
+    <div class="dossier">
+
+        <p class="dossier-label">ЛИЧНОЕ ДЕЛО № 02</p>
+
+        <h2>Начало нашей истории</h2>
+
+        <p>
+            Два дня в дороге — немаленькая цена за одну встречу.
+            Но именно тогда мы наконец увидели друг друга
+            не через экран, а вживую.
+        </p>
+
+        <p>
+            Я до сих пор помню тот день. И рад, что ты тогда
+            решилась преодолеть такое расстояние ради нас.
+        </p>
+
+        <button class="start-button" id="nextChapterButton2">
+            Продолжить ♥
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ТРЕТЬЯ ГЛАВА -->
+<section class="welcome chapter hidden" id="chapter3">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 03 / 08
+    </p>
+
+    <div class="chapter-number">03</div>
+
+    <h1>
+        Неспокойное
+        <span>небо</span>
+    </h1>
+
+    <p class="description">
+        Обратная дорога должна была стать обычным перелётом.
+        Но небесная гладь решила, что нам слишком спокойно.
+
+        Самолёт то и дело напоминал, что он не автобус,
+        а мы — пассажиры довольно неспокойного рейса.
+
+        Что сопровождало нас большую часть полёта?
+    </p>
+
+    <input
+        type="text"
+        id="answerInput3"
+        class="answer-input"
+        placeholder="Введи свой ответ..."
+        autocomplete="off"
+    >
+
+    <button class="start-button" id="answerButton3">
+        Ответить ♥
+    </button>
+
+    <p class="feedback" id="feedback3"></p>
+
+</section>
+
+<!-- ДОСЬЕ № 03 -->
+<section class="success-reveal hidden" id="successReveal3">
+<img
+    src="assets/photos/krutoye-pike.jpg"
+    alt="Крутое пике"
+    class="deacon-image"
+>
+    <div class="dossier">
+
+        <p class="dossier-label">ЛИЧНОЕ ДЕЛО № 03</p>
+
+        <h2>Наш неспокойный рейс</h2>
+<p>
+    После такого перелёта мы, кажется, заслужили
+    участие в «Крутом пике». 
+</p>
+        <p>
+            Кажется, пилот решил, что обычного перелёта
+            нам будет недостаточно.
+        </p>
+
+        <p>
+            Почти весь путь самолёт трясло, но зато
+            мы проходили его вместе. И даже такая
+            дорога теперь стала частью нашей истории.
+        </p>
+
+        <p>
+            Главное, что в итоге мы благополучно
+            добрались домой. ♥
+        </p>
+
+        <button class="start-button" id="nextChapterButton3">
+            Продолжить ♥
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ЧЕТВЁРТАЯ ГЛАВА -->
+<section class="welcome chapter hidden" id="chapter4">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 04 / 08
+    </p>
+
+    <div class="chapter-number">04</div>
+
+    <h1>
+        Большой
+        <span>улов</span>
+    </h1>
+
+    <p class="description">
+        На этот раз охотиться пришлось не на зомби,
+        а на обитателей озера.
+
+        И, кажется, у одного из нас улов оказался
+        настолько внушительным, что его уже не спрячешь
+        от статистики.
+
+        Какая рыба чаще всего оказывалась в твоих руках
+        в тот день?
+    </p>
+
+    <input
+        type="text"
+        id="answerInput4"
+        class="answer-input"
+        placeholder="Введи свой ответ..."
+        autocomplete="off"
+    >
+
+    <button class="start-button" id="answerButton4">
+        Ответить ♥
+    </button>
+
+    <p class="feedback" id="feedback4"></p>
+
+</section>
+
+<!-- ДОСЬЕ № 04 -->
+<section class="success-reveal hidden" id="successReveal4">
+
+    <img
+        src="assets/photos/fishing.jpg"
+        alt="Наша рыбалка"
+        class="deacon-image"
+    >
+
+    <img
+        src="assets/photos/fishing2.jpg"
+        alt="Ещё один момент с рыбалки"
+        class="deacon-image"
+    >
+
+    <div class="dossier">
+
+        <p class="dossier-label">ЛИЧНОЕ ДЕЛО № 04</p>
+
+        <h2>Большой улов</h2>
+
+        <p>
+            В тот день у озера явно был свой фаворит.
+            Плотва клевала так, будто решила
+            лично обеспечить тебе рекордный улов.
+        </p>
+
+        <p>
+            И пусть это не самое эпичное приключение
+            в нашей истории, зато одно из тех,
+            которые приятно вспоминать. ♥
+        </p>
+
+        <button class="start-button" id="nextChapterButton4">
+            Продолжить ♥
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ПЯТАЯ ГЛАВА -->
+<section class="welcome chapter hidden" id="chapter5">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 05 / 08
+    </p>
+
+    <div class="chapter-number">05</div>
+
+    <h1>
+        Особый
+        <span>язык любви</span>
+    </h1>
+
+    <p class="description">
+        В отношениях у каждой пары есть свой способ
+        выражать нежность.
+
+        Кто-то пишет длинные признания, кто-то
+        придумывает милые прозвища.
+
+        А у нас, кажется, романтика иногда принимает
+        несколько своеобразную форму.
+
+        Какими двумя словами мы можем выразить друг другу
+        особую теплоту и привязанность?
+    </p>
+
+    <input
+        type="text"
+        id="answerInput5"
+        class="answer-input"
+        placeholder="Введи свой ответ..."
+        autocomplete="off"
+    >
+
+    <button class="start-button" id="answerButton5">
+        Ответить ♥
+    </button>
+
+    <p class="feedback" id="feedback5"></p>
+
+</section>
+<!-- ПЯТОЕ ДОСЬЕ -->
+<section class="success-reveal hidden" id="successReveal5">
+
+    <div class="dossier">
+
+        <p class="dossier-label">ЛИЧНОЕ ДЕЛО № 05</p>
+
+        <h2>Наш особый язык любви</h2>
+
+        <p>
+            У каждой пары есть свои маленькие странности.
+            У нас — две особенно выразительные.
+
+            И, кажется, за этими словами скрывается куда
+            больше нежности, чем можно было бы подумать со стороны.
+
+            Не знаю, насколько это похоже на романтику по учебнику,
+            но по-нашему — самое то. ♥
+        </p>
+
+        <button class="start-button" id="nextChapterButton5">
+            Продолжить ♥
+        </button>
+
+    </div>
+
+</section>
+<!-- ШЕСТАЯ ГЛАВА -->
+<section class="welcome chapter hidden" id="chapter6">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 06 / 08
+    </p>
+
+    <div class="chapter-number">06</div>
+
+    <h1>
+        Мелодия,
+        <span>которая напоминала</span>
+    </h1>
+
+    <p class="description">
+        Иногда даже когда люди не общаются и пытаются убежать от всего,
+        они всё равно продолжают думать друг о друге.
+
+        У нас был период, когда мы целых три месяца
+        не разговаривали. И всё же одна песня
+        почему-то продолжала напоминать нам друг о друге.
+
+        Как она называлась?
+    </p>
+
+    <input
+        type="text"
+        id="answerInput6"
+        class="answer-input"
+        placeholder="Введи название песни..."
+        autocomplete="off"
+    >
+
+    <button class="start-button" id="answerButton6">
+        Ответить ♥
+    </button>
+
+    <p class="feedback" id="feedback6"></p>
+
+</section>
+<!-- ШЕСТОЕ ДОСЬЕ -->
+<section class="success-reveal hidden" id="successReveal6">
+
+    <div class="dossier">
+
+        <p class="dossier-label">ЛИЧНОЕ ДЕЛО № 06</p>
+
+        <h2>То, что оставалось между нами</h2>
+
+        <p>
+            Три месяца — вроде бы немаленький срок.
+            За это время многое может измениться,
+            но почему-то некоторые вещи никуда не исчезают.
+
+            Эта песня стала для нас чем-то большим,
+            чем просто музыкой. Она напоминала о человеке,
+            которого, как оказалось, всё равно не получалось
+            просто взять и забыть.
+
+            Забавно, что даже когда мы молчали,
+            кое-что всё равно продолжало говорить за нас. ♥
+        </p>
+<a
+    href="https://www.youtube.com/watch?v=pcxZYkahDyY"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="start-button"
+    style="display: block; text-align: center; text-decoration: none;"
+>
+    Послушать ту самую песню ♥
+</a>
+        <button class="start-button" id="nextChapterButton6">
+            Продолжить ♥
+        </button>
+
+    </div>
+
+</section>
+<!-- СЕДЬМАЯ ГЛАВА -->
+<section class="welcome chapter hidden" id="chapter7">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 07 / 08
+    </p>
+
+    <div class="chapter-number">07</div>
+
+    <h1>
+        Сообщение,
+        <span>которое я храню</span>
+    </h1>
+
+    <p class="description">
+        Есть одно твоё сообщение, которое я храню до сих пор.
+
+        В нём ты писала о том, что за всю свою жизнь
+        так и не смогла найти кое-кого, кто был бы
+        хотя бы немного похож на одного человека.
+
+        Я не знаю, помнишь ли ты, что именно тогда написала,
+        но мне интересно: ты помнишь, о чём было это сообщение?
+    </p>
+
+    <textarea
+        id="answerInput7"
+        class="answer-input"
+        placeholder="Напиши всё, что вспомнишь..."
+        rows="3"
+    ></textarea>
+
+    <button class="start-button" id="answerButton7">
+        Ответить ♥
+    </button>
+
+    <p class="feedback" id="feedback7"></p>
+
+</section>
+<!-- СЕДЬМОЕ ДОСЬЕ -->
+<section class="success-reveal hidden" id="successReveal7">
+
+    <div class="dossier">
+
+        <p class="dossier-label">ЛИЧНОЕ ДЕЛО № 07</p>
+
+        <h2>Слова, которые остались со мной</h2>
+
+        <p>
+            «А я думала, как я теперь найду кого-то
+            хоть немного похожего, не нашла, да и за всю жизнь
+            не находила».
+        </p>
+
+        <p>
+            Я не знаю, помнишь ли ты, когда написала это.
+            Но я помню.
+
+            И, наверное, именно поэтому эти слова до сих пор
+            так много для меня значат.
+
+            Иногда одно сообщение может значить гораздо больше,
+            чем кажется в момент, когда его отправляешь. ♥
+        </p>
+
+        <button class="start-button" id="nextChapterButton7">
+            Продолжить ♥
+        </button>
+
+    </div>
+
+</section>
+<!-- ВОСЬМАЯ ГЛАВА -->
+<section class="welcome chapter hidden" id="chapter8">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • ГЛАВА 08 / 08
+    </p>
+
+    <div class="chapter-number">08</div>
+
+    <h1>
+        А что,
+        <span>если бы всё повторилось?</span>
+    </h1>
+
+    <p class="description">
+        Если бы тебе дали возможность вернуться
+        в тот самый момент, когда совершенно случайный
+        человек появился на твоём экране...
+
+        Ты бы знала, к чему всё приведёт?
+
+        А главное — позволила бы этой истории
+        начаться снова?
+    </p>
+
+    <textarea
+        id="answerInput8"
+        class="answer-input"
+        placeholder="Мне очень интересно узнать твой ответ..."
+        rows="4"
+    ></textarea>
+
+    <button class="start-button" id="answerButton8">
+        Завершить историю ♥
+    </button>
+
+    <p class="feedback" id="feedback8"></p>
+
+</section>
+<!-- ФИНАЛ -->
+<section class="welcome chapter hidden" id="finalReveal">
+
+    <p class="subtitle">
+        ОПЕРАЦИЯ: МОЁ СЕРДЦЕ • МИССИЯ ВЫПОЛНЕНА
+    </p>
+
+    <div class="chapter-number">♥</div>
+
+    <h1>
+        И это только
+        <span>начало нашей истории</span>
+    </h1>
+
+    <div class="dossier">
+
+        <p>
+            Кто бы мог подумать, что случайное сообщение
+            на Twitch приведёт нас сюда?
+
+            От Days Gone до совместных путешествий,
+            от первой встречи на вокзале до всех тех моментов,
+            которые теперь принадлежат только нам.
+        </p>
+
+        <p>
+            Я рад, что однажды написал тебе.
+            Рад, что несмотря на разные обстоятельства,
+            мы нашли дорогу друг к другу.
+
+            И я хочу, чтобы впереди у нас было ещё
+            очень много воспоминаний.
+        </p>
+
+        <p>
+            Спасибо, что однажды стала частью моей жизни.
+            И за то, что продолжаешь ею быть. ♥
+        </p>
+
+        <h2>А теперь...</h2>
+
+        <p>
+            У меня есть для тебя кое-что ещё.
+            Надеюсь, тебе понравится. ♥
+        </p>
+
+        <a
+            href="steam://run/570"
+            class="start-button"
+            style="display: block; text-align: center; text-decoration: none;"
+        >
+            Забрать сюрприз 🎁
+        </a>
+
+    </div>
+
+</section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
